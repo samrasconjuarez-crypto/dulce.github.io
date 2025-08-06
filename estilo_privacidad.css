@@ -1,0 +1,31 @@
+#contenedor_principal{
+    margin: 20px;
+    padding: 30px;
+    border-radius: 20px;
+ 
+}
+#flex_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px; 
+}
+
+
+#cont_priv{
+    text-align: justify;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #fed4e8;
+   
+ 
+}
+
+
+
+
+#foto_ejemplo img {
+   width: 100%;
+    border-radius: 20px;
+    border: solid #ba1c69 3px;
+}
